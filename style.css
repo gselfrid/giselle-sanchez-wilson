@@ -141,7 +141,7 @@ table {
         text-shadow: 1px 1px 3px var(--text);
     }
 
-    h1{
+    .h1-img a{
         font-size: 2rem;
     }
 
@@ -170,15 +170,23 @@ table {
     .intro-title-reels,
     .intro-title-past{
         padding: 5rem 0;
-        text-align: left;
         font-size: 3rem;
         color: var(--text);
     }
 
-    header h2{
+
+    .page-title{
+        text-align: center;
         display: block;
         margin: 5rem;
         width: 30%;
+        font-size: 2rem;
+        display: block;
+        padding: var(--common-space);
+        background-color: var(--accent);
+        border-top-left-radius: 50px;
+        border-bottom-right-radius: 50px;
+        box-shadow: 4px 4px 10px var(--primary);
     }
 
     .intro-title-hp{
@@ -236,6 +244,27 @@ table {
 
     }
 
+    .calendar h3{
+        text-align: center;
+        margin: 2rem;
+        font-size: 1.75rem;
+    }
+
+    table{
+        margin: auto;
+        width: 100%;
+    }
+
+    th{
+        text-align: center;
+    }
+
+    th, td{
+        padding: 2rem 1rem;
+        border: 1px solid var(--body-back);
+        width: 2rem;
+    }
+
     .hp-grid {
         display: grid;
         grid-template-columns: 1fr 1.5fr;
@@ -271,6 +300,7 @@ table {
       }
 
     .button, button{
+        width: 70%;
         display: block;
         margin: var(--common-space) auto;
         text-align: center;
@@ -528,6 +558,21 @@ table {
         outline: none;
     }
 
+    .img-link:focus-visible {
+        outline: none;
+    }
+    
+    .img-link:has(img):focus-visible img {
+        outline: 3px dashed var(--body-back);
+        outline-offset: 3px;
+    }
+
+    .contact a:focus{
+        outline: none;
+        border: 2px dashed var(--body-back);
+        background-color: var(--accent);
+    }
+
     nav [aria-current="page"]{
         background-color: var(--accent);
         color: var(--secondary);
@@ -574,7 +619,7 @@ table {
             grid-template-columns: 1fr;
         }
 
-        header h2{
+        .page-title{
             box-sizing: border-box;
             margin: auto;
             width: 100%;
