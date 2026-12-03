@@ -1,6 +1,6 @@
-@layer reset, base, layout, components, utilities, states, overrides, print;
-
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@layer reset, base, layout, components, utilities, states, overrides, print;
 
 @layer reset{
     *::before,
@@ -168,7 +168,14 @@ table {
     .intro-title-hp,
     .intro-title-head,
     .intro-title-reels,
-    .intro-title-past{
+    .intro-title-past,
+    .intro-title-headg,
+    .intro-title-alice,
+    .intro-title-annie,
+    .intro-title-ariel,
+    .intro-title-cind,
+    .intro-title-anita,
+    .intro-title-prom{
         padding: 5rem 0;
         font-size: 3rem;
         color: var(--text);
@@ -212,6 +219,55 @@ table {
 
     .intro-title-past{
         background-image: url("backgrounds/onstage-background.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-headg{
+        background-image: url("headshots/main headshots for download-2.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-alice{
+        background-image: url("past production img/alice-thumbnail.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-annie{
+        background-image: url("past production img/annie-thumbnail.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-cind{
+        background-image: url("past production img/Cinderella/cindy-5.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-ariel{
+        background-image: url("past production img/The Little Mermaid/lil mer-4.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-anita{
+        background-image: url("past production img/west-side-story-thumbnail.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .intro-title-prom{
+        background-image: url("past production img/prom-thumbnail.jpeg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: 100%;
